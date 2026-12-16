@@ -5,7 +5,9 @@
 This repository documents my hands-on Windows Server 2025 administration lab. The purpose of this project is to develop practical Windows Server administration skills and gain an understanding of the technologies and services used in Windows-based IT infrastructure.
 
 This repository also serves as technical documentation and a future reference for the configurations, tasks, and implementations completed during the learning process.
+
 Objectives
+
 The main objectives of this lab include:
 1. Hyper-V and Network Configuration
 - Creating and managing virtual machines using Hyper-V.
