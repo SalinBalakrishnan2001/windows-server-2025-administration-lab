@@ -1,6 +1,7 @@
-Windows Server 2025 Administration Lab
+**Windows Server 2025 Administration Lab**
 
-Overview
+**Overview**
+
 This repository documents my hands-on Windows Server 2025 administration lab. The purpose of this project is to develop practical Windows Server administration skills and gain an understanding of the technologies and services used in Windows-based IT infrastructure.
 
 This repository also serves as technical documentation and a future reference for the configurations, tasks, and implementations completed during the learning process.
