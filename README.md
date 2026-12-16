@@ -6,7 +6,7 @@ This repository documents my hands-on Windows Server 2025 administration lab. Th
 
 This repository also serves as technical documentation and a future reference for the configurations, tasks, and implementations completed during the learning process.
 
-Objectives
+**Objectives**
 
 The main objectives of this lab include:
 1. Hyper-V and Network Configuration
