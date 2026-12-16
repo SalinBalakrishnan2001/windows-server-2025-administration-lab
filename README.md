@@ -51,6 +51,8 @@ Technologies Used
 - Windows Admin Center
 - RSAT
   
-Project Status
+**Project Status:**
+
 This is an ongoing hands-on learning project. Configurations, implementation procedures, screenshots, and troubleshooting experiences will be documented and updated as the project progresses.
-Current Learning Status: Currently learning DHCP administration and its configuration in Windows Server 2025.
+
+**Current Learning Status:** Currently learning DHCP administration and its configuration in Windows Server 2025.
