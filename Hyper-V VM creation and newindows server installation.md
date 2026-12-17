@@ -62,3 +62,5 @@ Configured the virtual network adapter through Hyper-V VM Settings to establish 
 **Purpose:**
 To understand virtual network adapter configuration, external network connectivity, and isolated communication between virtual machines using Hyper-V virtual switches.
 
+**After completing Windows activation, changed the network switch of the VM (DC-VM) from External to Private to establish an isolated lab network.**
+
