@@ -1,12 +1,12 @@
-**Windows Server 2025 Administration Lab**
+##Windows Server 2025 Administration Lab##
 
-**Overview**
+###Overview###
 
 This repository documents my hands-on Windows Server 2025 administration lab. The purpose of this project is to develop practical Windows Server administration skills and gain an understanding of the technologies and services used in Windows-based IT infrastructure.
 
 This repository also serves as technical documentation and a future reference for the configurations, tasks, and implementations completed during the learning process.
 
-**Objectives**
+###Objectives###
 
 The main objectives of this lab include:
 1. Hyper-V and Network Configuration
@@ -41,7 +41,7 @@ The main objectives of this lab include:
 - Performing remote administration using Remote Server Administration Tools (RSAT).
 - Exploring Windows Server management tools and administrative features.
 
-Technologies Used
+###Technologies Used###
 - Windows Server 2025
 - Windows 10 Pro
 - Microsoft Hyper-V
