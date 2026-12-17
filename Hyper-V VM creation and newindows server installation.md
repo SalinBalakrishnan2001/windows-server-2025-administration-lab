@@ -41,4 +41,24 @@ Used Hyper-V Virtual Switch Manager to create and configure virtual switches for
 **Purpose:**
 To understand different Hyper-V networking configurations and how virtual machines communicate with each other, the host system, and external networks.
 
+### 1.3 Virtual Network Adapter Configuration and Network Switching
+
+Configured the virtual network adapter through Hyper-V VM Settings to establish network connectivity.
+
+**1. Connecting to External Virtual Switch**
+- Opened the virtual machine Settings in Hyper-V Manager.
+- Selected Network Adapter.
+- Attached the previously created External Virtual Switch.
+- Started the virtual machine and verified internet connectivity.
+- Used the external network connection for online Windows activation, where applicable.
+
+**2. Switching to Private Virtual Network**
+- Shut down the virtual machine.
+- Opened VM Settings and selected Network Adapter.
+- Changed the connected virtual switch from External to Private.
+- Started the virtual machine.
+- Configured the network settings for the isolated lab environment.
+
+**Purpose:**
+To understand virtual network adapter configuration, external network connectivity, and isolated communication between virtual machines using Hyper-V virtual switches.
 
