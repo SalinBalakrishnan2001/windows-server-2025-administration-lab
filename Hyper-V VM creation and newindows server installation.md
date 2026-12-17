@@ -64,3 +64,28 @@ To understand virtual network adapter configuration, external network connectivi
 
 **After completing Windows activation, changed the network switch of the VM (DC-VM) from External to Private to establish an isolated lab network.**
 
+### 1.6 Static IP Address Configuration
+
+Configured a static IPv4 address on the Domain Controller VM (DC-VM) using Server Manager and Network Adapter settings.
+
+**Network Configuration:**
+
+| Parameter | Configuration |
+|---|---|
+| IP Address | 192.168.1.100 |
+| Subnet Mask | 255.255.255.0 |
+| Default Gateway | Not configured |
+| Preferred DNS | 127.0.0.1 (loop back address) |
+
+**Implementation Steps:**
+- Opened Server Manager and selected Local Server.
+- Accessed the network adapter settings.
+- Opened Internet Protocol Version 4 (TCP/IPv4) properties.
+- Selected manual IP address configuration.
+- Assigned the static IP address 192.168.1.100.
+- Configured the subnet mask and preferred DNS address.
+- Verified the configuration using `ipconfig /all` or `get-netipaddress`.
+
+**Purpose:**
+
+To assign a fixed IP address to the Domain Controller, ensuring consistent network communication and DNS availability for domain-connected systems.
