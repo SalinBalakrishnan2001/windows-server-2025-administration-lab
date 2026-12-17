@@ -24,7 +24,7 @@
 - Completed the operating system installation.
 - Configured the initial administrator password and logged in.
 
-### 1.3 Hyper-V Virtual Switch Configuration
+### 1.4 Hyper-V Virtual Switch Configuration
 
 Used Hyper-V Virtual Switch Manager to create and configure virtual switches for virtual machine network connectivity.
 
