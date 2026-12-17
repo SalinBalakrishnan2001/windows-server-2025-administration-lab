@@ -41,7 +41,7 @@ Used Hyper-V Virtual Switch Manager to create and configure virtual switches for
 **Purpose:**
 To understand different Hyper-V networking configurations and how virtual machines communicate with each other, the host system, and external networks.
 
-### 1.3 Virtual Network Adapter Configuration and Network Switching
+### 1.5 Virtual Network Adapter Configuration and Network Switching
 
 Configured the virtual network adapter through Hyper-V VM Settings to establish network connectivity.
 
