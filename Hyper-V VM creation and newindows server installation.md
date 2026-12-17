@@ -24,6 +24,21 @@
 - Completed the operating system installation.
 - Configured the initial administrator password and logged in.
 
-### Screenshots
+### 1.3 Hyper-V Virtual Switch Configuration
+
+Used Hyper-V Virtual Switch Manager to create and configure virtual switches for virtual machine network connectivity.
+
+**1. External Virtual Switch**
+- Created an External Virtual Switch using the physical network adapter.
+- Enabled virtual machines to communicate with the external network.
+- Allowed virtual machines to access the internet through the host's physical network connection.
+
+**2. Private Virtual Switch**
+- Created a Private Virtual Switch for isolated communication between virtual machines.
+- Enabled communication between virtual machines connected to the same private switch.
+- No direct communication with the physical host or external network.
+
+**Purpose:**
+To understand different Hyper-V networking configurations and how virtual machines communicate with each other, the host system, and external networks.
 
 
