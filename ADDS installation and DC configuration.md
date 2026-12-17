@@ -38,7 +38,7 @@ After installing the AD DS role:
 4. In the Deployment Configuration page, select **Add a new forest**.
 5. Enter the root domain name:
 
-   `techcorp.local`
+   `domainvm.local`
 
 6. Continue to the Domain Controller Options page.
 7. Configure the required domain controller options and set a Directory Services Restore Mode (DSRM) password.
@@ -55,8 +55,9 @@ After restarting:
 - Sign in using the domain administrator account.
 - Open Server Manager and verify that AD DS and DNS roles are available.
 - Open Active Directory Users and Computers.
-- Verify that the `techcorp.local` domain is displayed.
+- Verify that the `domainvm.local` domain is displayed.
 - Use `ipconfig /all` or `get-netipaddress` to verify the server's network and DNS configuration.
 
 ## 6. Screenshots
 
+![AD DS Installation](Screenshots/ADDS)
